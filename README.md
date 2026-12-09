@@ -6,6 +6,8 @@
 
 Scans your repository with [Rebel Verified](https://github.com/RebelTechLabsInc) — findings become prioritized, actionable fixes, and every scan is persisted so you can **verify** resolution with a rescan-compare loop instead of trusting "should be fixed".
 
+The canonical source is `main` in [RebelTechLabsInc/rebel-verified-action](https://github.com/RebelTechLabsInc/rebel-verified-action). Start with [AGENTS.md](AGENTS.md) to contribute.
+
 ## Quick start
 
 1. Get a free API key:
@@ -32,6 +34,10 @@ Scans your repository with [Rebel Verified](https://github.com/RebelTechLabsInc)
    ```
 
 Findings appear as workflow annotations; the job fails when findings exist (`fail-on-findings: false` to warn-only).
+
+## Validation
+
+There is no local application to install. For an authorized integration check, pin the composite action to the commit under review in a test repository with the required secret and confirm the workflow reports a scan ID and findings count. The quick start calls the scan service; do not run it against repositories you are not authorized to scan.
 
 ## Inputs
 
